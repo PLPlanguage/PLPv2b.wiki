@@ -1,3 +1,3 @@
 # Reference
-* print
-* cond && other && loop 
+# print
+# cond && other && loop 
