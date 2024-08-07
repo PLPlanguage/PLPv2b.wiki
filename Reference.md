@@ -28,5 +28,5 @@
 ### dec4
 ### dec12
 ### dec8
-## COmplex numbers (advanced)
+## Complex numbers (advanced)
 ### Inum
