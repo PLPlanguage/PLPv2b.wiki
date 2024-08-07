@@ -1,23 +1,23 @@
-# keywords
-## operators
+# Keywords
+## Operators
 ### and
 ### or
 ### no
 ### more
 ### less
-## conditions and loops
+## Conditions and loops
 ### cond & other
 ### loop
 ### when
 ### loopeach
 ### selector & selection
 ### indexof
-# functions
+# Functions
 ## print in the programming
 ### print
 ### fprint
-# variables
-## integer and long numbers
+# Variables
+## Integer and long numbers
 ### in
 ### uin
 ### usin
